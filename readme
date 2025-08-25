@@ -1,0 +1,22 @@
+### 1. Frostbyte Review Sentiment Dashboard
+Description: Interactive dashboard tracking customer sentiment metrics for Frostbyte products.
+- **Link**: [View on Tableau Online](https://us-east-1.online.tableau.com/#/site/alexychew-07248ad0df/workbooks/3217792?:origin=card_share_link)
+- **Features**:
+  - Time series analysis of sentiment scores across truck brand, grouped by each city
+  - Color coding to reveal concentration of highest volume of negative sentiment scores
+  
+- Finding: 'Revenge of the Curds' truck performance should be investigated, in particular in Mumbai and Munich
+
+### 2. Frostbyte Review Sentiment Pulse Metric
+**Description**: Tableau Pulse metric tracking sentiment trends with AI-powered insights.
+- **Link**: [View on Tableau Pulse](https://us-east-1.online.tableau.com/pulse/site/alexychew-07248ad0df/metrics/1cfbf330-f2f6-44ab-bc2d-7d83af1f6ff0)
+- **Features**:
+  - Automated trend detection
+  - Expected range calculations
+  - Historical pattern analysis
+  - Natural language explanations
+
+- Finding: Just 3 members in Truck Brand make up the majority (52%) of Positive Review Sentiment (The Mega Melt, Smoky BBQ, The Mac Shack)
+  - Top performing Cities are Nice, Cairo, Seattle, and Boston - could be a good area to investigate the cause of this good performance
+  - Better Off Bread, Peking Truck, and Kitakata Ramen Bar are the 3 top performing Truck Brands and their performance should be analyzed deeper  
+  - Bottom contributors by Brand are Freezing Point, Cheeky Greek, and Revenge of the Curds 
